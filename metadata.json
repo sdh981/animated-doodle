@@ -1,0 +1,5 @@
+{
+  "name": "*FreeClaw Command Center",
+  "description": "A dashboard for managing an autonomous multi-agent system, featuring Gemini-powered tools for Upwork freelancing, client communication, and agent blueprint generation.",
+  "requestFramePermissions": []
+}

@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "IBM Plex Mono", monospace;
+  --font-head: "Syne", sans-serif;
+  --color-bg: #07080d;
+  --color-bg2: #0e1018;
+  --color-bg3: #141720;
+  --color-border: #1e2230;
+  --color-cyan: #00f5d4;
+  --color-cyan-dim: rgba(0,245,212,0.12);
+  --color-cyan-glow: rgba(0,245,212,0.4);
+  --color-amber: #f5a623;
+  --color-amber-dim: rgba(245,166,35,0.12);
+  --color-red: #ff4d6d;
+  --color-purple: #a855f7;
+  --color-gemini-blue: #1A73E8;
+}
+
+body {
+  background-color: var(--color-bg);
+  color: #e2e8f0;
+  font-family: "IBM Plex Mono", monospace;
+  min-height: 100vh;
+  background-image: 
+    linear-gradient(rgba(0,245,212,0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0,245,212,0.03) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.gemini-grad-text {
+  background: linear-gradient(90deg, #1A73E8, #a855f7, #ff4d6d);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gemini-grad-bg {
+  background: linear-gradient(90deg, #1A73E8, #a855f7, #ff4d6d);
+}
+
+.gemini-grad-border {
+  border-image: linear-gradient(90deg, #1A73E8, #a855f7, #ff4d6d) 1;
+}
+
+::-webkit-scrollbar { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--color-border); border-radius: 2px; }
+::-webkit-scrollbar-thumb:hover { background: #64748b; }
+
+@keyframes pulse-glow {
+  0%, 100% { opacity: 1; } 50% { opacity: 0.3; }
+}
+.animate-pulse-glow {
+  animation: pulse-glow 2s infinite;
+}
+
+@keyframes spin-slow {
+  to { transform: rotate(360deg); }
+}
+.animate-spin-slow {
+  animation: spin-slow 0.8s linear infinite;
+}
+
+.perspective-1000 {
+  perspective: 1000px;
+}
+.transform-style-3d {
+  transform-style: preserve-3d;
+}
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
